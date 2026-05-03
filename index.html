@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sami Abdelhaleem - Flutter Developer portfolio featuring projects, experience, and services."
+    />
+    <title>Sami Abdelhaleem | Flutter Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <nav class="navbar container" aria-label="Main navigation">
+        <!-- <a href="#home" class="logo" ><i class="devicon-mysql-original"  style="font-size: 2.5rem;"></i></a> -->
+        <a href="#home" class="logo" ><i class="devicon-svelte-plain"  style="font-size: 2.5rem;"></i></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          Menu
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills &amp; Tools</a></li>
+          <li><a href="#feedback">Feedback</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle interactive" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          🌙
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container" id="home">
+        <div class="hero-content reveal" data-delay="0">
+          <p class="eyebrow">Hello, I am</p>
+          <h1>Sami Abdelhaleem</h1>
+          <p class="typing-line">
+            <span class="typing-prefix">I build as a </span>
+            <span id="typing-text" aria-live="polite"></span>
+          </p>
+          <p class="hero-intro">
+            Flutter developer crafting elegant, high-performance mobile apps with a clean user experience and reliable backend integration.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary interactive" href="#experience">View Work</a>
+            <a class="btn btn-secondary interactive" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" data-delay="120">
+          <img
+            src="./images/profile.jpeg"
+            alt="Profile image of Sami Abdelhaleem"
+
+
+            loading="eager"
+          />
+        </div>
+      </section>
+
+      <section class="section container" id="about">
+        <div class="section-head reveal">
+          <p class="eyebrow">About</p>
+          <h2>Building thoughtful products with clarity and performance.</h2>
+        </div>
+        <div class="split about-layout">
+          <div class="reveal" data-delay="0">
+            <img
+              src="./images/profile2.png"
+              alt="Portrait of Sami Abdelhaleem"
+              width="560"
+              height="680"
+              loading="lazy"
+              class="rounded-image interactive"
+              data-lightbox="Profile image of Sami Abdelhaleem"
+            />
+          </div>
+          <div class="about-text reveal" data-delay="120">
+            <p>
+              I am Sami Abdelhaleem, a Flutter Developer focused on turning product ideas into scalable and polished mobile experiences.
+            </p>
+            <p>
+              My story started with curiosity for how great apps feel effortless. Today, I combine solid architecture, animation details, and clean UI implementation to deliver apps users trust daily.
+            </p>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="education">
+        <div class="section-head reveal">
+          <p class="eyebrow">Education</p>
+          <h2>Continuous learning with a product mindset.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <h3>B.Sc. in Computer Science</h3>
+            <p class="meta">University of Fayoum · 2022 - 2026</p>
+            <p>Focused on software engineering, mobile development, and user-centered product thinking.</p>
+          </article>
+          <article class="timeline-item reveal" data-delay="90">
+            <h3>Advanced Flutter &amp; Dart Track</h3>
+            <p class="meta">ITI Academy · 2025</p>
+            <p>Production architecture, state management patterns, and API integration for real-world apps.</p>
+          </article>
+          <article class="timeline-item reveal" data-delay="180">
+            <h3>Mobile Apps and Firebase</h3>
+            <p class="meta">NTI Academy · 2026</p>
+            <p>Authentication, Firestore modeling, and analytics implementation for scalable app features.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="experience">
+        <div class="section-head reveal">
+          <p class="eyebrow">Experience &amp; Projects</p>
+          <h2>Selected roles and case-driven Flutter work.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <h3>Flutter Developer</h3>
+            <p class="meta">Freelance · 2025 - Present</p>
+            <p>Delivered 10+ cross-platform apps, reduced release cycles with reusable components, and improved retention with UX refinements.</p>
+          </article>
+          <article class="timeline-item reveal" data-delay="90">
+            <h3>Mobile App Developer Intern</h3>
+            <p class="meta">NTI Academy · 2025 - 2026</p>
+            <p>Built API-connected modules, collaborated with designers, and shipped production-ready interfaces for client projects.</p>
+          </article>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card reveal interactive">
+            <div class="work-media-wrap">
+              <img src="./images/weatherapp.png" alt="Fintech mobile app interface" loading="lazy"  />
+              <div class="work-overlay">
+                <a href="./case-study.html" class="btn btn-secondary interactive">View Case Study</a>
+                <a href="#" class="btn btn-ghost interactive">Live Demo</a>
+              </div>
+            </div>
+            <h3>News App</h3>
+            <p>A fast and reliable app that delivers the latest news from multiple sources.</p>
+            <a class="interactive" href="https://github.com/Sami-Saqr/News-App-NTI" target="_blank" rel="noreferrer">GitHub</a>
+          </article>
+          <article class="work-card reveal interactive" data-delay="120">
+            <div class="work-media-wrap">
+              <img src="./images/ecommerce.png" alt="Health tracking app interface" loading="lazy"  />
+              <div class="work-overlay">
+                <a href="./case-study.html" class="btn btn-secondary interactive">View Case Study</a>
+                <a href="#" class="btn btn-ghost interactive">Live Demo</a>
+              </div>
+            </div>
+            <h3>E-commerce App</h3>
+            <p>A complete shopping experience that allows users to browse, search, and purchase products.</p>
+            <a class="interactive" href="https://github.com/Sami-Saqr/wears-shop-" target="_blank" rel="noreferrer">GitHub</a>
+          </article>
+          <article class="work-card reveal interactive">
+            <div class="work-media-wrap">
+              <img src="./images/todoApp.png" alt="E-learning app dashboard" loading="lazy" />
+              <div class="work-overlay">
+                <a href="./case-study.html" class="btn btn-secondary interactive">View Case Study</a>
+                <a href="#" class="btn btn-ghost interactive">Live Demo</a>
+              </div>
+            </div>
+            <h3>Todo App</h3>
+            <p>A simple and effective task management app for organizing daily activities.</p>
+            <a class="interactive" href="https://github.com/Sami-Saqr/ToDo-App" target="_blank" rel="noreferrer">GitHub</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="skills">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills &amp; Tools</p>
+          <h2>Reliable stack for shipping quality apps fast.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal interactive"><i class="devicon-flutter-plain colored" aria-hidden="true"></i><h3>Flutter</h3></article>
+          <article class="skill-card reveal interactive" data-delay="40"><i class="devicon-dart-plain skill-icon colored" aria-hidden="true"></i><h3>Dart</h3></article>
+          <article class="skill-card reveal interactive" data-delay="80"><i class="devicon-postman-plain skill-icon colored" aria-hidden="true"></i><h3>REST APIs</h3></article>
+          <article class="skill-card reveal interactive" data-delay="120"><i class="devicon-git-plain skill-icon colored" aria-hidden="true"></i><h3>Git</h3></article>
+          <article class="skill-card reveal interactive" data-delay="160"><i class="devicon-firebase-plain skill-icon colored" aria-hidden="true"></i><h3>Firebase</h3></article>
+          <article class="skill-card reveal interactive" data-delay="200"><i class="devicon-figma-plain skill-icon colored" aria-hidden="true"></i><h3>UI/UX Basics</h3></article>
+        </div>
+      </section>
+
+      <section class="section container" id="feedback">
+        <div class="section-head reveal">
+          <p class="eyebrow">Feedback</p>
+          <h2>What clients and teammates say.</h2>
+        </div>
+        <div class="feedback-grid">
+          <article class="quote-card reveal">
+            <p>"Sami translated our product vision into a smooth Flutter app that looked premium and performed flawlessly."</p>
+            <h3>Omar Farouk</h3>
+            <span>Product Manager</span>
+          </article>
+          <article class="quote-card reveal" data-delay="80">
+            <p>"Fast delivery, clean code, and excellent communication. The final result exceeded expectations."</p>
+            <h3>Nour Hassan</h3>
+            <span>Startup Founder</span>
+          </article>
+          <article class="quote-card reveal" data-delay="160">
+            <p>"Great eye for UI detail and responsive behavior. Our app became easier and more enjoyable to use."</p>
+            <h3>Mahmoud Ali</h3>
+            <span>Lead Designer</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="services">
+        <div class="section-head reveal">
+          <p class="eyebrow">Services</p>
+          <h2>End-to-end support for Flutter products.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal interactive">
+            <h3>Mobile App Development</h3>
+            <p>Build high-quality cross-platform apps with robust architecture and smooth performance.</p>
+          </article>
+          <article class="service-card reveal interactive" data-delay="80">
+            <h3>UI Implementation</h3>
+            <p>Translate design systems into pixel-perfect responsive interfaces with micro-interactions.</p>
+          </article>
+          <article class="service-card reveal interactive" data-delay="160">
+            <h3>API Integration</h3>
+            <p>Connect secure backend services, optimize data flow, and ensure reliable app behavior.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="contact">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something meaningful.</h2>
+        </div>
+        <div class="split contact-layout">
+          <div class="contact-info reveal">
+            <p><strong>Email:</strong> <a class="interactive" href="mailto:samysakr929@gmail.com">samysakr929@gmail.com</a></p>
+            <p><strong>LinkedIn:</strong> <a class="interactive" href="https://www.linkedin.com/in/sami-abdelhallim-8a78b2245" target="_blank" rel="noreferrer">www.linkedin.com/in/sami-abdelhallim-8a78b2245</a></p>
+            <a href="mailto:samysakr929@gmail.com" class="btn btn-primary interactive">Get in touch</a>
+          </div>
+          <form class="contact-form reveal" data-delay="120">
+            <label>
+              Name
+              <input class="interactive" type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input class="interactive" type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea class="interactive" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </label>
+            <button class="btn btn-primary interactive" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>Sami Abdelhaleem</p>
+        <p>&copy; <span id="year"></span> All rights reserved.</p>
+        <div class="footer-links">
+          <a class="interactive" href="https://github.com/Sami-Saqr" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="interactive" href="https://www.linkedin.com/in/sami-abdelhallim-8a78b2245" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close interactive" type="button" aria-label="Close lightbox">&times;</button>
+      <img src="" alt="" id="lightbox-image" />
+      <p id="lightbox-caption"></p>
+    </div>
+
+    <button class="back-to-top interactive" id="back-to-top" type="button" aria-label="Back to top">
+      ↑
+    </button>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
